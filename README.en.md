@@ -10,9 +10,9 @@ code or a message.
   Web: https://quran.re/ — Android, iOS.
 - **Quran.re Tadabbur**: study of the text (translations, tafsir, qira'at, word by word, grammar). Web: https://tadabbur.re/
 
-> **Permanent reference: https://quran.re/liens.md** — this address will never change; the file is updated in place, with its changelog at
-> the top (in French; parameter names and examples are universal). A copy is in this repository: [`liens.md`](liens.md).
-> Explanatory page with examples and prompts to copy: https://quran.re/liens/
+> **Permanent reference: https://quran.re/dev/links.md** — this address will never change; the file is updated in place, with its changelog at
+> the top (in French; parameter names and examples are universal). A copy is in this repository: [`links.md`](links.md).
+> Explanatory page with examples and prompts to copy: https://quran.re/dev/
 
 ## Get started in 1 minute
 
@@ -38,7 +38,7 @@ on the platform, see [platforms](docs/plateformes.md), in French), otherwise in 
 
 ## Contents
 
-- [`liens.md`](liens.md): full reference (copy of https://quran.re/liens.md).
+- [`links.md`](links.md): full reference (copy of https://quran.re/dev/links.md).
 - [`docs/`](docs/): building each link type, platforms, what is possible or not, stability, code examples
   (JavaScript, Kotlin, Swift), FAQ — in French; the code examples are language-neutral.
 - [`prompts/en/`](prompts/en/): one full prompt per link type, to give to an AI or a developer.
@@ -54,7 +54,7 @@ on the platform, see [platforms](docs/plateformes.md), in French), otherwise in 
 
 ## Staying up to date
 
-Check https://quran.re/liens.md (or this repository) again: every change is dated. Published link forms are **read for life**: a link shared
+Check https://quran.re/dev/links.md (or this repository) again: every change is dated. Published link forms are **read for life**: a link shared
 today will work tomorrow.
 
 ## Contact

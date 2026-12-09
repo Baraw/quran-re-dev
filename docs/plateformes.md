@@ -15,12 +15,12 @@ Ce qui change d'une plateforme à l'autre, c'est **qui l'ouvre** : l'application
 - L'application revendique les adresses `https://quran.re/` (« App Links » vérifiés) pour ces chemins exacts : `/`,
   `/index.html`, `/app.html`, `/l`, `/3`, `/7`, `/ligne`, `/memo`, `/revision`, `/download`. Un lien `https://quran.re/?sourate=2&verset=255`
   (chemin `/`) s'ouvre donc **dans l'application** si elle est installée, sinon dans le navigateur.
-- Restent dans le navigateur : `https://quran.re/ouvrir…` (page de choix de l'application), `https://quran.re/liens/` et
-  `https://quran.re/liens.md` (documentation), et tout autre chemin.
+- Restent dans le navigateur : `https://quran.re/ouvrir…` (page de choix de l'application), `https://quran.re/dev/…` et
+  les anciennes adresses `https://quran.re/liens…` (documentation), et tout autre chemin.
 
 ## iOS / iPadOS (application Quran.re)
 
-- L'application revendique `https://quran.re/` (« liens universels ») **sauf** `/ouvrir`, `/liens`, `/liens.md` et les
+- L'application revendique `https://quran.re/` (« liens universels ») **sauf** `/ouvrir`, `/dev…`, `/liens…` et les
   pages de Tadabbur (`/tadabbur…`), qui restent dans le navigateur.
 - Comme partout sur iOS : un lien touché dans une application (Messages, Mail, WhatsApp, Notes…) ouvre l'application ; une
   adresse **tapée** dans la barre de Safari ouvre le site. Un appui long sur le lien propose les deux.

@@ -1,6 +1,6 @@
 # Construire chaque type de lien
 
-> Référence complète et à jour : https://quran.re/liens.md. Les exemples ci-dessous sont générés depuis le registre officiel des liens.
+> Référence complète et à jour : https://quran.re/dev/links.md. Les exemples ci-dessous sont générés depuis le registre officiel des liens.
 
 Rappels : Quran.re lit ses paramètres après `?` (`https://quran.re/?clé=valeur&…`) ; Tadabbur lit tout après `#`
 (`https://tadabbur.re/#s2v255&clé=valeur`). Encodez les valeurs avec un encodeur d'URL standard. N'écrivez que ce qui est
@@ -190,14 +190,15 @@ Prompt complet à donner à une IA ou à un développeur : [`prompts/fr/universe
 
 _Livret de Tadjwîd, groupe de lecture, écrans de l'app, langue, liens courts._
 
-tadjwid= ouvre le livret de Tadjwîd sur un chapitre ; khatm= rejoint un groupe de lecture (code donné par l'app) ; vue= ouvre un écran ; lang= choisit la langue de l'interface.
+tadjwid= ouvre le livret de Tadjwîd sur un chapitre (tadjwid=sommaire : le livret entier, sur son sommaire) ; khatm= rejoint un groupe de lecture (code donné par l'app) ; vue= ouvre un écran ; lang= choisit la langue de l'interface.
 
 partage= ouvre la recherche avec un texte déjà saisi, par exemple « 2:255 » ou un nom de sourate.
 
-Liens courts publics, figés : quran.re/3, quran.re/7, quran.re/ligne, quran.re/memo, quran.re/revision. Les liens de séance (quran.re/l#s=…) sont fabriqués par l'app seulement.
+Liens courts publics, figés : quran.re/3, quran.re/7, quran.re/ligne, quran.re/memo, quran.re/revision, quran.re/tadjwid (livret de Tadjwîd). Les liens de séance (quran.re/l#s=…) sont fabriqués par l'app seulement.
 
 **Exemples**
 
+- https://quran.re/?tadjwid=sommaire  → Livret de Tadjwîd, sur son sommaire
 - https://quran.re/?tadjwid=qalqala  → Livret de Tadjwîd : la qalqala
 - https://quran.re/?vue=recherche&lang=en  → Recherche, interface en anglais
 - https://quran.re/?partage=2%3A255  → Recherche pré-remplie « 2:255 »

@@ -1,7 +1,7 @@
 # Intervalle de versets — prompt
 
 ```text
-Tu es un développeur. Tu dois écrire du code (dans le langage de mon projet) qui CONSTRUIT des liens profonds vers les applications Quran.re et Quran.re Tadabbur. La référence officielle, toujours à jour, est https://quran.re/liens.md : lis-la avant de commencer et en cas de doute elle fait foi sur ce prompt.
+Tu es un développeur. Tu dois écrire du code (dans le langage de mon projet) qui CONSTRUIT des liens profonds vers les applications Quran.re et Quran.re Tadabbur. La référence officielle, toujours à jour, est https://quran.re/dev/links.md : lis-la avant de commencer et en cas de doute elle fait foi sur ce prompt.
 
 Règles générales (obligatoires) :
 - Quran.re (moushaf en images de pages scannées) : base https://quran.re/ ; paramètres en query (?clé=valeur&…), encodés avec un encodeur d'URL standard.
@@ -25,5 +25,5 @@ Exemples attendus :
 - https://quran.re/?plage=2:255-257,2:285-286  → Deux morceaux de la sourate Al-Baqara
 - https://quran.re/?plage=112:1-114:6&audio=1  → Les trois dernières sourates, écoute activée
 
-Livrable : une fonction pure (entrées → lien ou null), ses tests unitaires avec les exemples ci-dessus, et une courte note expliquant comment revérifier https://quran.re/liens.md (adresse définitive, journal des changements en tête) pour rester à jour.
+Livrable : une fonction pure (entrées → lien ou null), ses tests unitaires avec les exemples ci-dessus, et une courte note expliquant comment revérifier https://quran.re/dev/links.md (adresse définitive, journal des changements en tête) pour rester à jour.
 ```

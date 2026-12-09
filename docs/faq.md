@@ -26,7 +26,7 @@ le lien (voir [exemples de code](exemples-code.md)).
 Oui pour Quran.re : `lang=fr|en|es|ar|ur|bn|hi|id`, pour cette ouverture.
 
 **Mes liens d'aujourd'hui fonctionneront-ils dans un an ?**
-Oui : les formes publiées sont lues à vie. Revérifiez https://quran.re/liens.md pour les nouveautés.
+Oui : les formes publiées sont lues à vie. Revérifiez https://quran.re/dev/links.md pour les nouveautés.
 
 **Comment faire revenir la personne dans mon application ?**
 Avec `retour=` si votre application est inscrite sur la liste officielle (voir [construire](construire.md)). Ouvrez une

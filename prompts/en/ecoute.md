@@ -1,7 +1,7 @@
 # Listening — prompt
 
 ```text
-You are a developer. Write code (in my project's language) that BUILDS deep links to the Quran.re and Quran.re Tadabbur apps. The official reference, always up to date, is https://quran.re/liens.md: read it before starting; when in doubt it prevails over this prompt.
+You are a developer. Write code (in my project's language) that BUILDS deep links to the Quran.re and Quran.re Tadabbur apps. The official reference, always up to date, is https://quran.re/dev/links.md: read it before starting; when in doubt it prevails over this prompt.
 
 General rules (mandatory):
 - Quran.re (mushaf as scanned page images): base https://quran.re/; parameters in the query (?key=value&…), encoded with a standard URL encoder.
@@ -71,5 +71,5 @@ Expected examples:
 - https://quran.re/?plage=78:1-16&audio=1&rs=infinity&rec=houssary  → Start of An-Naba' looping, reciter Al-Husary
 - https://quran.re/?sourate=2&verset=255&audio=1&trad=1&sp=0.75  → Ayat al-Kursi, slow, with translation
 
-Deliverable: a pure function (inputs → link or null), its unit tests using the examples above, and a short note explaining how to re-check https://quran.re/liens.md (permanent address, changelog at the top) to stay up to date.
+Deliverable: a pure function (inputs → link or null), its unit tests using the examples above, and a short note explaining how to re-check https://quran.re/dev/links.md (permanent address, changelog at the top) to stay up to date.
 ```

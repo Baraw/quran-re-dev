@@ -1,14 +1,16 @@
 # Liens profonds de Quran.re et Quran.re Tadabbur — référence publique
 
-> **Adresse définitive : https://quran.re/liens.md** — ce fichier est mis à jour EN PLACE, son adresse ne changera jamais.
+> **Adresse définitive : https://quran.re/dev/links.md** — ce fichier est mis à jour EN PLACE, son adresse ne changera jamais.
 > Pour rester à jour, il suffit de revérifier cette même adresse : le journal des changements est juste en dessous.
-> Version explicative (non technique, avec exemples et prompts à copier) : https://quran.re/liens/
+> Version explicative (non technique, avec exemples et prompts à copier) : https://quran.re/dev/
 >
-> Version du 2026-12-09, générée depuis le registre commun des deux applications (version v0.34.0). Ne pas recopier les listes
+> Version du 2026-12-10, générée depuis le registre commun des deux applications (version v0.36.0). Ne pas recopier les listes
 > ci-dessous ailleurs : elles changent ; relire ce fichier.
 
 ## Journal des changements
 
+- **2026-12-10** — Nouvelles adresses, internationales : page https://quran.re/dev/, référence https://quran.re/dev/links.md, dépôt https://github.com/Baraw/quran-re-dev. Les anciennes (quran.re/liens/, quran.re/liens.md, quran-re-liens) redirigent pour toujours.
+- **2026-12-09** — Livret de Tadjwîd : tadjwid=sommaire ouvre le livret entier sur son sommaire (lien de partage de l'app), et lien court quran.re/tadjwid.
 - **2026-12-09** — Première publication de cette référence (formes déjà lues par les apps depuis 2026 : rien ne change pour les liens existants).
 
 ## 0. En bref
@@ -75,7 +77,7 @@ Base : `https://quran.re/` (la page de l'application, `https://quran.re/app.html
 | `lang` | `langue` | fr \| en \| es \| ar \| ur \| bn \| hi \| id | Langue de l'interface à l'ouverture. |
 | `khatm` | `groupe`, `group` | code d'invitation | Rejoindre un groupe de lecture (code donné par l'app, jamais un mot de passe). |
 | `quiz` | `salle` | 6 chiffres | Rejoindre une partie de quiz en groupe (code affiché par l'animateur). |
-| `tadjwid` | `tajwid`, `tajweed`, `tadjwide` | identifiant de chapitre (voir la liste) | Ouvre le livret de Tadjwîd sur ce chapitre. |
+| `tadjwid` | `tajwid`, `tajweed`, `tadjwide` | identifiant de chapitre (voir la liste), ou sommaire | Ouvre le livret de Tadjwîd sur ce chapitre ; « sommaire » l'ouvre sur son sommaire. |
 | `outil` | `o` | memo.<codes> \| quiz.<codes> (voir Mémorisation et Quiz) | Ouvre une séance de mémorisation ou de quiz SEUL déjà réglée, sur la plage du lien. Codes : section Mémorisation / Quiz (registre). Rien à voir avec quiz= (partie en groupe). |
 | `retour` | — | mot de la liste officielle (voir Retour) | Affiche un bouton pour renvoyer le passage à une application partenaire déclarée. Jamais une adresse. |
 | `vue` | — | signets \| recherche \| parametres \| groupe \| allerA \| memorisation \| quiz \| khatm | Ouvre un écran de l'app (sans position). |
@@ -422,6 +424,7 @@ Un lien neutre : la personne choisit Quran.re ou Tadabbur, et installe l'app si 
 
 Livret de Tadjwîd, groupe de lecture, écrans de l'app, langue, liens courts.
 
+- https://quran.re/?tadjwid=sommaire  → Livret de Tadjwîd, sur son sommaire
 - https://quran.re/?tadjwid=qalqala  → Livret de Tadjwîd : la qalqala
 - https://quran.re/?vue=recherche&lang=en  → Recherche, interface en anglais
 - https://quran.re/?partage=2%3A255  → Recherche pré-remplie « 2:255 »

@@ -10,9 +10,9 @@ application, un QR code ou un message.
   Web : https://quran.re/ — Android, iOS.
 - **Quran.re Tadabbur** : l'étude du texte (traductions, tafsir, qirâʾât, mot à mot, grammaire). Web : https://tadabbur.re/
 
-> **Référence définitive : https://quran.re/liens.md** — cette adresse ne changera jamais ; le fichier est mis à jour en place, avec son
-> journal des changements en tête. Une copie est dans ce dépôt : [`liens.md`](liens.md).
-> Page explicative avec exemples et prompts à copier : https://quran.re/liens/
+> **Référence définitive : https://quran.re/dev/links.md** — cette adresse ne changera jamais ; le fichier est mis à jour en place, avec son
+> journal des changements en tête. Une copie est dans ce dépôt : [`links.md`](links.md).
+> Page explicative avec exemples et prompts à copier : https://quran.re/dev/
 
 ## Démarrage en 1 minute
 
@@ -40,7 +40,7 @@ l'application si elle est installée (selon la plateforme, voir [plateformes](do
 
 | Document | Contenu |
 |---|---|
-| [`liens.md`](liens.md) | Référence complète : tous les paramètres, valeurs, moushafs, récitateurs (copie de https://quran.re/liens.md) |
+| [`links.md`](links.md) | Référence complète : tous les paramètres, valeurs, moushafs, récitateurs (copie de https://quran.re/dev/links.md) |
 | [`docs/construire.md`](docs/construire.md) | Construire chaque type de lien, avec exemples |
 | [`docs/plateformes.md`](docs/plateformes.md) | Web, PWA, Android, iOS, applications tierces, QR codes, messageries : ce qui s'ouvre où |
 | [`docs/possible.md`](docs/possible.md) | Ce que l'on peut faire et ce que l'on ne peut pas faire |
@@ -61,7 +61,7 @@ l'application si elle est installée (selon la plateforme, voir [plateformes](do
 
 ## Rester à jour
 
-Revérifiez https://quran.re/liens.md (ou ce dépôt) : chaque changement y est daté. Les formes de lien publiées sont **lues à vie** : un lien
+Revérifiez https://quran.re/dev/links.md (ou ce dépôt) : chaque changement y est daté. Les formes de lien publiées sont **lues à vie** : un lien
 diffusé aujourd'hui fonctionnera demain.
 
 ## Contact

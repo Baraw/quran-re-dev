@@ -1,7 +1,7 @@
 # Autres liens — prompt
 
 ```text
-Tu es un développeur. Tu dois écrire du code (dans le langage de mon projet) qui CONSTRUIT des liens profonds vers les applications Quran.re et Quran.re Tadabbur. La référence officielle, toujours à jour, est https://quran.re/liens.md : lis-la avant de commencer et en cas de doute elle fait foi sur ce prompt.
+Tu es un développeur. Tu dois écrire du code (dans le langage de mon projet) qui CONSTRUIT des liens profonds vers les applications Quran.re et Quran.re Tadabbur. La référence officielle, toujours à jour, est https://quran.re/dev/links.md : lis-la avant de commencer et en cas de doute elle fait foi sur ce prompt.
 
 Règles générales (obligatoires) :
 - Quran.re (moushaf en images de pages scannées) : base https://quran.re/ ; paramètres en query (?clé=valeur&…), encodés avec un encodeur d'URL standard.
@@ -12,7 +12,7 @@ Règles générales (obligatoires) :
 - Un paramètre facultatif absent = comportement par défaut de l'app : n'écris que ce qui est demandé.
 
 Type de lien : AUTRES LIENS de Quran.re.
-- Livret de Tadjwîd : https://quran.re/?tadjwid=<chapitre> ; chapitres :
+- Livret de Tadjwîd : https://quran.re/?tadjwid=<chapitre>, ou https://quran.re/?tadjwid=sommaire (livret entier, sur son sommaire ; lien court équivalent : https://quran.re/tadjwid) ; chapitres :
 - aadaab : Les règles de bienséance (âdâb) de la récitation du Saint Coran
 - makharij : Le point d’articulation des lettres arabes
 - tajwid : Définition du Tajwîd
@@ -45,9 +45,10 @@ Type de lien : AUTRES LIENS de Quran.re.
 - Langue de l'interface : lang=<fr|en|es|ar|ur|bn|hi|id> (combinable avec tout lien)
 - Groupe de lecture : https://quran.re/?khatm=<code d'invitation donné par l'app> (n'en invente jamais)
 Exemples attendus :
+- https://quran.re/?tadjwid=sommaire  → Livret de Tadjwîd, sur son sommaire
 - https://quran.re/?tadjwid=qalqala  → Livret de Tadjwîd : la qalqala
 - https://quran.re/?vue=recherche&lang=en  → Recherche, interface en anglais
 - https://quran.re/?partage=2%3A255  → Recherche pré-remplie « 2:255 »
 
-Livrable : une fonction pure (entrées → lien ou null), ses tests unitaires avec les exemples ci-dessus, et une courte note expliquant comment revérifier https://quran.re/liens.md (adresse définitive, journal des changements en tête) pour rester à jour.
+Livrable : une fonction pure (entrées → lien ou null), ses tests unitaires avec les exemples ci-dessus, et une courte note expliquant comment revérifier https://quran.re/dev/links.md (adresse définitive, journal des changements en tête) pour rester à jour.
 ```
